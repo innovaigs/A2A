@@ -31,3 +31,12 @@ All submissions, including submissions by project members, require review. We
 use GitHub pull requests for this purpose. Consult
 [GitHub Help](https://help.github.com/articles/about-pull-requests/) for more
 information on using pull requests.
+
+## Developing Sales Agents
+
+The `sales_system` is a complex, multi-agent system designed for end-to-end sales automation. When contributing to this system, please adhere to the following principles:
+
+*   **Modularity**: Each agent should be a self-contained module with a clear and specific responsibility.
+*   **Clarity**: Code should be well-documented, with clear explanations of the agent's logic and decision-making processes.
+*   **Testability**: Every new feature or change should be accompanied by unit and integration tests to ensure the reliability of the system.
+*   **Data Privacy**: All agents must handle data in a way that is compliant with GDPR, CCPA, and other relevant privacy regulations.
